@@ -1,0 +1,22 @@
+[
+	{
+		"source_column": "ID",
+		"column_type": "int"
+	},
+	{
+		"column_name": "NAME",
+		"column_type": "string"
+	},
+	{
+		"column_name": "SALARY",
+		"column_type": "double"
+	},
+	{
+		"column_name": "GENDER",
+		"column_type": "string"
+	},
+	{
+		"column_name": "DEPTID",
+		"column_type": "int"
+	},
+]

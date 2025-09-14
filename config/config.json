@@ -1,0 +1,18 @@
+{
+  "sources": [
+    {
+      "source_id" : 1,
+      "source_type": "csv",
+      "source_path": "D:/users/nitish/source_data/emp.csv",
+      "source_schema": "D:/users/nitish/data_projects/data-ingestion/schema/emp_schema.json"
+    }
+  ],
+  "targets": [
+    {
+      "target_id" : 1,
+      "target_type": "hive",
+      "schema": "data_bronze",
+      "table_name": "emp"
+    }
+  ]
+}
